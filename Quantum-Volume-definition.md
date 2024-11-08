@@ -18,6 +18,7 @@ While our reference implementation also checks the standard 2/3 minimum heavy ou
 | Confidence | The statistical confidence threshold (user setting) to reject the null hypothesis (that this heavy-output generation rate could 
 
 | Output | Meaning |
+|---|---|
 | HOG | The average rate of "heavy-output generation" per shot (where "heavy outputs" are defined as those with above-median probability in the ideal) |
 | CLOPS | The average number of circuit layers per second, of all trials |
 | XEB | The average cross entropy of all trials |
