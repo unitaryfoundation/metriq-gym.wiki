@@ -8,16 +8,19 @@ While our reference implementation also checks the standard 2/3 minimum heavy ou
 
 # Schema
 
-| Property | Meaning |
+| Input | Meaning |
 |---|---|
 | Device | Name of quantum computer |
 | Date | When the benchmarks were collected |
 | Qubits | How many qubits were used |
 | Shots | The number of circuit and measurement repetitions per trial |
 | Trials | The number of randomly-generated unitary circuits trialed |
+| Confidence | The statistical confidence threshold (user setting) to reject the null hypothesis (that this heavy-output generation rate could 
+
+| Output | Meaning |
 | HOG | The average rate of "heavy-output generation" per shot (where "heavy outputs" are defined as those with above-median probability in the ideal) |
 | CLOPS | The average number of circuit layers per second, of all trials |
 | XEB | The average cross entropy of all trials |
 | EPLG | Based on amortization of the cross entropy, the average error per layer of gates |
-| Confidence | The statistical confidence threshold (user setting) to reject the null hypothesis (that this heavy-output generation rate could have been produced by guessing measurement outputs with expected 50% success rate) |
+have been produced by guessing measurement outputs with expected 50% success rate) |
 | Pass? | Whether the certification protocol passed for the test |
