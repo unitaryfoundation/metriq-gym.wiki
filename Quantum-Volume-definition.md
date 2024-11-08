@@ -15,7 +15,7 @@ While our reference implementation also checks the standard 2/3 minimum heavy ou
 | Qubits | How many qubits were used |
 | Shots | The number of circuit and measurement repetitions per trial |
 | Trials | The number of randomly-generated unitary circuits trialed |
-| Confidence | The statistical confidence threshold (user setting) to reject the null hypothesis (that this heavy-output generation rate could 
+| Confidence | The statistical confidence threshold (user setting) to reject the null hypothesis (that this heavy-output generation rate could have been produced by guessing measurement outputs with expected 50% success rate) |
 
 | Output | Meaning |
 |---|---|
@@ -23,5 +23,4 @@ While our reference implementation also checks the standard 2/3 minimum heavy ou
 | CLOPS | The average number of circuit layers per second, of all trials |
 | XEB | The average cross entropy of all trials |
 | EPLG | Based on amortization of the cross entropy, the average error per layer of gates |
-have been produced by guessing measurement outputs with expected 50% success rate) |
 | Pass? | Whether the certification protocol passed for the test |
