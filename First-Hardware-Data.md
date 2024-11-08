@@ -2,7 +2,7 @@
 
 Consult [this page](https://github.com/unitaryfund/metriq-gym/wiki/Quantum-Volume-definition) for further information on how we define quantum volume.
 
-| Device | Date | Qubits | Shots | Trials | EPLG | QV-CLOPS | XEB | HOG | Confidence | Pass? |
+| Device | Date | Qubits | Shots | Trials | QV-EPLG | QV-CLOPS | XEB | HOG | Confidence | Pass? |
 |---|---|---|---|---|---|---|---|---|---|---|
 | ibm-nazca | 2024-11-06 | 5 | 1_000 | 10 | 0.1218 | 11834.09 | 0.5222 | 0.6709 | 0.025 | Yes |         
 | ibm-nazca | 2024-11-06 | 6 | 1_000 | 10 | 0.4835 | 15630.00 | 0.0189 | 0.509 | 0.025 | No |         
