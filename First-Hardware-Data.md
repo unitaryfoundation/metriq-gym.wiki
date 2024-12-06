@@ -19,6 +19,17 @@ Parameters were set to default values from [qiskit-device-benchmarking](https://
 | ibm-nazca | 2024-11-12 | 100 | 100 | 1000 | twirled | 29704 |         
 | ibm-sherbrooke | 2024-11-12 | 100 | 100 | 1000 | twirled | 28711 |
 
+# CHSH Bell experiment
+
+Parameters were set to default values from [qiskit-device-benchmarking](https://github.com/qiskit-community/qiskit-device-benchmarking/blob/main/qiskit_device_benchmarking/bench_code/bell/bell_experiment.py).
+
+The closer the values in the "Violation" column are to the theoretical maximum CHSH inequality of $2 \sqrt{2} \approx 2.828427$, the better the benchmark.
+
+| Device | Date | Physical Qubits | Shots | Trials | Readout Error (Qubit-0) | Readout Error (Qubit-1) | Violation |
+|---|---|---|---|---|---|---|---|
+| ibm-strasbourg | 2024-12-05 | [0, 1] | 300 | 1 | 1.340e-2 | 1.580e-2 | 2.599609375 |       
+| ibm-brussels | 2024-12-05 | [0, 1] | 300 | 1 | 1.140e-2 | 1.310e-2 | 2.673828125 |
+
 
 [comment]: <> (| Device | EPLG | Mirror-QV | CHSH | CLOPS | Commit-id | Date |)
 [comment]: <> (| - | - | - | - | - | - | - |)
