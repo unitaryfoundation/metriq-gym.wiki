@@ -25,10 +25,9 @@ Parameters were set to default values from [qiskit-device-benchmarking](https://
 
 The closer the values in the "Violation" column are to the theoretical maximum CHSH inequality of $2 \sqrt{2} \approx 2.828427$, the better the benchmark.
 
-| Device | Date | Physical Qubits | Shots | Trials | Readout Error (Qubit-0) | Readout Error (Qubit-1) | Violation |
-|---|---|---|---|---|---|---|---|
-| ibm-strasbourg | 2024-12-05 | [0, 1] | 300 | 1 | 1.340e-2 | 1.580e-2 | 2.599609375 |       
-| ibm-brussels | 2024-12-05 | [0, 1] | 300 | 1 | 1.140e-2 | 1.310e-2 | 2.673828125 |
+| Device | Date | Shots | Largest connected component size | 
+|---|---|---|---|
+| ibm-sherbrooke | 2024-12-10 | 512 | 0.9055118 |
 
 
 [comment]: <> (| Device | EPLG | Mirror-QV | CHSH | CLOPS | Commit-id | Date |)
