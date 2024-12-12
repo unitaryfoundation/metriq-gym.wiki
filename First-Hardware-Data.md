@@ -28,6 +28,7 @@ The closer the values in the "Violation" column are to the theoretical maximum C
 | Device | Date | Shots | Largest connected component size | 
 |---|---|---|---|
 | ibm-sherbrooke | 2024-12-10 | 512 | 0.9055118 |
+| ibm-strasbourg | 2024-12-12 | 512 | 0.7007874 |
 
 
 [comment]: <> (| Device | EPLG | Mirror-QV | CHSH | CLOPS | Commit-id | Date |)
