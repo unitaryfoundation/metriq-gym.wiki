@@ -23,15 +23,16 @@ Parameters were set to default values from [qiskit-device-benchmarking](https://
 
 Parameters were set to default values from [qiskit-device-benchmarking](https://github.com/qiskit-community/qiskit-device-benchmarking/blob/main/qiskit_device_benchmarking/bench_code/bell/bell_experiment.py).
 
-The closer the values in the "Violation" column are to the theoretical maximum CHSH inequality of $2 \sqrt{2} \approx 2.828427$, the better the benchmark.
+The closer the values in the "Violation" column are to the theoretical maximum CHSH inequality of $2 \sqrt{2} \approx 2.828427$, the better the benchmark. Looks at the "largest connected component size" (LCCS)
 
-| Device | Date | Shots | Largest connected component size / nodes | 
-|---|---|---|---|
-| ibm-sherbrooke | 2024-12-10 | 512 | 0.9055118 |
-| ibm-strasbourg | 2024-12-12 | 512 | 0.7007874 |
-| ibm-brussels | 2024-12-12 | 512 |   0.9842519 |
-| ibm-kyiv | 2024-12-12 | 512 |       0.9921259 |
-| ibm-brisbane | 2024-12-12 | 512 |   0.9842519 |
+| Device | Date | Shots | LCCS / nodes | LCCS
+|---|---|---|---|---|
+| ibm-sherbrooke | 2024-12-10 | 512 | 0.9055118 | |
+| ibm-strasbourg | 2024-12-12 | 512 | 0.7007874 | |
+| ibm-brussels | 2024-12-12 | 512 |   0.9842519 | |
+| ibm-kyiv | 2024-12-12 | 512 |       0.9921259 | | 
+| ibm-brisbane | 2024-12-12 | 512 |   0.9842519 | 125 |
+
 
 [comment]: <> (| Device | EPLG | Mirror-QV | CHSH | CLOPS | Commit-id | Date |)
 [comment]: <> (| - | - | - | - | - | - | - |)
