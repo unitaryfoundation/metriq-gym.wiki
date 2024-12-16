@@ -30,7 +30,7 @@ The closer the values in the "Violation" column are to the theoretical maximum C
 | ibm-sherbrooke | 2024-12-10 | 512 | 0.9055118 | |
 | ibm-strasbourg | 2024-12-12 | 512 | 0.7007874 | |
 | ibm-brussels | 2024-12-12 | 512 |   0.9842519 | |
-| ibm-kyiv | 2024-12-12 | 512 |       0.9921259 | | 
+| ibm-kyiv | 2024-12-12 | 512 |       0.9842519 | 125 | 
 | ibm-brisbane | 2024-12-12 | 512 |   0.9842519 | 125 |
 
 
