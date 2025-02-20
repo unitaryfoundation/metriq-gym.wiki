@@ -5,6 +5,7 @@ This wiki page summarizes useful information on some of quantum devices from dif
 |------------|---------------------|--------------------|-------|--------|---------------|-------------------------------|---------|-------|
 | `IBM` | `ibm-sherbrooke`    | Superconducting Qubits (fixed-coupling)|    127   | Digital     | 2D lattice      | ECR, ID, RZ, SX, X            | ✅   | ✅ | 
 | `IBM` | `ibm-strasbourg`    | Superconducting Qubits (fixed-coupling)|    127  | Digital   | 2D lattice      | ECR, ID, RZ, SX, X            | ✅   | ✅ | 
+| `IBM` | `ibm-nazca`    | Superconducting Qubits (fixed-coupling)|    127   | Digital     | 2D lattice      | ECR, ID, RZ, SX, X            | ✅   | ✅ | 
 | `IBM` | `ibm-brussels`    | Superconducting Qubits (fixed-coupling) |    127  | Digital   | 2D lattice      | ECR, ID, RZ, SX, X            | ✅   | ✅ | 
 | `IBM` | `ibm-kyiv`    | Superconducting Qubits (fixed-coupling)|    127  | Digital   | 2D lattice      | ECR, ID, RZ, SX, X            | ✅   | ✅ |
 | `IBM` | `ibm-brisbane`    | Superconducting Qubits (fixed-coupling)|    127  | Digital   | 2D lattice      | ECR, ID, RZ, SX, X            | ✅   | ✅ |
