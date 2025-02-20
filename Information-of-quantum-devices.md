@@ -15,7 +15,7 @@ This wiki page summarizes useful information on some of quantum devices from dif
 | `IonQ` | `Aria-2`            | Trapped Ions  ($^{171}Yb^+$) | 25  | Digital  | fully connected (chain)     | gpi, gpi2, ms                       | ✅   |   | 
 | `Quantinuum` | `H1-1`            | Trapped Ions  ($^{171}Yb^+$) | 20  | Digital  | fully connected (QCCD)     | 1Q rotation, zz, SU(4)                    | ✅   |   | 
 | `Quantinuum` | `H2`            | Trapped Ions  ($^{171}Yb^+$) | 56  | Digital  | fully connected (QCCD)     | 1Q rotation, zz, SU(4)                    | ✅   |   | 
-| `QuEra` | `Aquila`            | Neutral atoms (Rb-87) | 256  | Analog | fully connected     |   N/A ([analog simulation](https://docs.aws.amazon.com/braket/latest/developerguide/braket-quera-submitting-analog-program-aquila.html))                  |    |   | 
+| `QuEra` | `Aquila`            | Neutral atoms (Rb-87) | 256  | Analog | fully connected     |   N/A ([analog simulation](https://docs.aws.amazon.com/braket/latest/developerguide/braket-quera-submitting-analog-program-aquila.html))                  | ❌   |   | 
 
 
 [under construction...]
