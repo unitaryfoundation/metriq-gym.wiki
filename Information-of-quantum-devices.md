@@ -9,7 +9,7 @@ This wiki page summarizes useful information on some of quantum devices from dif
 | `IBM` | `ibm-brussels`    | Superconducting Qubits (fixed-coupling) |    127  | Digital   | 2D lattice      | ECR, ID, RZ, SX, X            | ✅   | ✅ | 
 | `IBM` | `ibm-kyiv`    | Superconducting Qubits (fixed-coupling)|    127  | Digital   | 2D lattice      | ECR, ID, RZ, SX, X            | ✅   | ✅ |
 | `IBM` | `ibm-brisbane`    | Superconducting Qubits (fixed-coupling)|    127  | Digital   | 2D lattice      | ECR, ID, RZ, SX, X            | ✅   | ✅ |
-| `Rigetti` | `Ankaa-3`    | Superconducting Qubits (tunable-coupling) |    84  | Digital    | 2D lattice      | rx, rz, iswap            | ✅   | ❌  | 
+| `Rigetti` | `Ankaa-3`    | Superconducting Qubits (tunable-coupling) |    82  | Digital    | 2D lattice      | rx, rz, iswap            | ✅   | ❌  | 
 | `IQM` | `Garnet`    | Superconducting Qubits (tunable-coupling) |    20  | Digital    | 2D lattice      | cz, prx            | ✅   |   | 
 | `IonQ` | `Aria-1`            | Trapped Ions  ($^{171}Yb^+$) | 25  | Digital  | fully connected (chain)     | gpi, gpi2, ms                       | ✅   |   | 
 | `IonQ` | `Aria-2`            | Trapped Ions  ($^{171}Yb^+$) | 25  | Digital  | fully connected (chain)     | gpi, gpi2, ms                       | ✅   |   | 
