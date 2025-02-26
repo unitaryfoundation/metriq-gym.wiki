@@ -20,18 +20,27 @@ Parameters were set to default values from [qiskit-device-benchmarking](https://
 | ibm-sherbrooke | 2024-11-12 | 100 | 100 | 1000 | twirled | 28711 |
 
 # CHSH Bell experiment
+https://github.com/unitaryfund/metriq-gym/commit/feb06fd2698c2ca8a95019f1c6ee096229cc45b8
 
-Parameters were set to default values from [qiskit-device-benchmarking](https://github.com/qiskit-community/qiskit-device-benchmarking/blob/main/qiskit_device_benchmarking/bench_code/bell/bell_experiment.py).
+bseq.input.json
+```
+{
+    "benchmark_name": "BSEQ",
+    "shots": 1000
+}
+```
+Commit:
+[feb06fd](https://github.com/unitaryfund/metriq-gym/commit/feb06fd2698c2ca8a95019f1c6ee096229cc45b8)
 
-The closer the values in the "Violation" column are to the theoretical maximum CHSH inequality of $2 \sqrt{2} \approx 2.828427$, the better the benchmark. Looks at the "largest connected component size" (LCCS)
+Command:
+```
+python metriq_gym/run.py dispatch bseq.input.json --provider <provider> --device <device> 
+```
 
-| Device | Date | Shots | LCCS / nodes | LCCS
+| provider | device | type | timestamp | output |
 |---|---|---|---|---|
-| ibm-sherbrooke | 2024-12-10 | 512 | 0.9055118 | 125 |
-| ibm-strasbourg | 2024-12-12 | 512 | 0.8897637 | 113 |
-| ibm-brussels | 2024-12-12 | 512 |   0.9763779 | 124 |
-| ibm-kyiv | 2024-12-12 | 512 |       0.9842519 | 125 | 
-| ibm-brisbane | 2024-12-12 | 512 |   0.9842519 | 125 |
+| ibm        | ibm_brussels                                         | BSEQ           | 2025-02-26T21:07:07.650854 |BSEQResult(largest_connected_size=52, fraction_connected=0.4094488188976378) |
+| ibm        | ibm_strasbourg                                       | BSEQ           | 2025-02-26T21:12:42.886197 |BSEQResult(largest_connected_size=37, fraction_connected=0.29133858267716534) |
 
 
 [comment]: <> (| Device | EPLG | Mirror-QV | CHSH | CLOPS | Commit-id | Date |)
