@@ -20,7 +20,6 @@ Parameters were set to default values from [qiskit-device-benchmarking](https://
 | ibm-sherbrooke | 2024-11-12 | 100 | 100 | 1000 | twirled | 28711 |
 
 # CHSH Bell experiment
-https://github.com/unitaryfund/metriq-gym/commit/feb06fd2698c2ca8a95019f1c6ee096229cc45b8
 
 bseq.input.json
 ```
@@ -39,8 +38,11 @@ python metriq_gym/run.py dispatch bseq.input.json --provider <provider> --device
 
 | provider | device | type | timestamp | output |
 |---|---|---|---|---|
-| ibm        | ibm_brussels                                         | BSEQ           | 2025-02-26T21:07:07.650854 |BSEQResult(largest_connected_size=52, fraction_connected=0.4094488188976378) |
-| ibm        | ibm_strasbourg                                       | BSEQ           | 2025-02-26T21:12:42.886197 |BSEQResult(largest_connected_size=37, fraction_connected=0.29133858267716534) |
+| ibm        | ibm_brussels                                         | BSEQ           | 2025-02-26T21:07:07.650854 |**BSEQResult(largest_connected_size=52, fraction_connected=0.4094488188976378)** |
+| ibm        | ibm_strasbourg                                       | BSEQ           | 2025-02-26T21:12:42.886197 |**BSEQResult(largest_connected_size=37, fraction_connected=0.29133858267716534)** |
+| ibm        | ibm_sherbrooke                                       | BSEQ           | 2025-02-26T21:26:20.717108 |
+| aws        | arn:aws:braket:eu-north-1::device/qpu/iqm/Garnet     | BSEQ           | 2025-02-26T21:21:58.614002 | |
+| arn:aws:braket:us-west-1::device/qpu/rigetti/Ankaa-3 | BSEQ           | 2025-02-26T21:24:00.500747 | |
 
 
 [comment]: <> (| Device | EPLG | Mirror-QV | CHSH | CLOPS | Commit-id | Date |)
