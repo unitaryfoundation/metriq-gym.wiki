@@ -1,4 +1,4 @@
-# Quantum volume
+# Quantum Volume (QV)
 
 Consult [this page](https://github.com/unitaryfund/metriq-gym/wiki/Quantum-Volume-definition) for further information on how we define quantum volume.
 
@@ -10,7 +10,7 @@ Consult [this page](https://github.com/unitaryfund/metriq-gym/wiki/Quantum-Volum
 | ibm-sherbrooke | 2024-11-05 | 6 | 1000 | 8 | 0.2481 | 15902.55 | 0.1807 | 0.5645 | 0.025 | No |         
 | ibm-sherbrooke | 2024-11-05 | 7 | 1000 | 8 | 0.3025 | 18108.49 | 0.0803 | 0.54275 | 0.025 | No | 
 
-# CLOPS
+# Circuit Layer Operation Per Second (CLOPS)
 
 Parameters were set to default values from [qiskit-device-benchmarking](https://github.com/qiskit-community/qiskit-device-benchmarking/tree/main/qiskit_device_benchmarking/clops).
 
@@ -19,7 +19,7 @@ Parameters were set to default values from [qiskit-device-benchmarking](https://
 | ibm-nazca | 2024-11-12 | 100 | 100 | 1000 | twirled | 29704 |         
 | ibm-sherbrooke | 2024-11-12 | 100 | 100 | 1000 | twirled | 28711 |
 
-# BSEQ (Bell State Effective Qubits)
+# Bell State Effective Qubits (BSEQ)
 
 bseq.input.json
 ```
