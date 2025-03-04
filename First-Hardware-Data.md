@@ -19,7 +19,7 @@ Parameters were set to default values from [qiskit-device-benchmarking](https://
 | ibm-nazca | 2024-11-12 | 100 | 100 | 1000 | twirled | 29704 |         
 | ibm-sherbrooke | 2024-11-12 | 100 | 100 | 1000 | twirled | 28711 |
 
-# CHSH Bell experiment
+# BSEQ (Bell State Effective Qubits)
 
 bseq.input.json
 ```
