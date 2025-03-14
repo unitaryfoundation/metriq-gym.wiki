@@ -26,8 +26,8 @@ python metriq_gym/run.py dispatch quantum_volume.input.json --provider <provider
 |ibm|ibm_brussels|Quantum Volume|2025-03-06T13:09:28.818993||
 |ibm|ibm_strasbourg|Quantum Volume|2025-03-06T13:10:22.988862||
 |ibm|ibm_sherbrooke|Quantum Volume|2025-03-06T13:09:54.316455||
-|aws|arn:aws:braket:eu-north-1::device/qpu/iqm/Garnet|Quantum Volume|2025-03-06T12:36:10.980330||
-|aws|arn:aws:braket:us-west-1::device/qpu/rigetti/Ankaa-3|Quantum Volume|2025-03-06T12:34:46.668602|**QuantumVolumeResult(num_qubits=4, confidence_pass=True, xeb=0.19129354830311393, hog_prob=0.6505000000000001, hog_pass=False, eplg=0.4613821420839094, p_value=0.0, trials=2)**|
+|aws|arn:aws:braket:eu-north-1::device/qpu/iqm/Garnet|Quantum Volume|2025-03-06T12:36:10.980330|QuantumVolumeResult(num_qubits=4, confidence_pass=True, xeb=0.7639047976125721, hog_prob=0.763, hog_pass=True, p_value=0.0, trials=2)|
+|aws|arn:aws:braket:us-west-1::device/qpu/rigetti/Ankaa-3|Quantum Volume|2025-03-06T12:34:46.668602|**QuantumVolumeResult(num_qubits=4, confidence_pass=True, xeb=0.19129354830311393, hog_prob=0.6505000000000001, hog_pass=False, p_value=0.0, trials=2)**|
 
 
 
