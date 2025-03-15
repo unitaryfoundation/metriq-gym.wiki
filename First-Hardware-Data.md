@@ -64,3 +64,29 @@ Parameters were set to default values from [qiskit-device-benchmarking](https://
 |---|---|---|---|---|---|---|
 | ibm-nazca | 2024-11-12 | 100 | 100 | 1000 | twirled | 29704 |         
 | ibm-sherbrooke | 2024-11-12 | 100 | 100 | 1000 | twirled | 28711 |
+
+
+# Quantum Machine Learning (QML) Kernel circuit accuracy
+
+Check [Issue 64](https://github.com/unitaryfund/metriq-gym/issues/63) for the plot of hardware results as a function of number of qubits.
+
+qml_kernel.input.json
+```
+{
+    "benchmark_name": "qml_kernel",
+    "num_qubits": 20,
+    "shots": 1024
+}
+```
+
+Command:
+```
+python metriq_gym/run.py dispatch qml_kernel.input.json --provider <provider> --device <device> 
+```
+
+| Device | Date | Qubits | Shots | Trials | Accuracy |
+|---|---|---|---|---|---|
+| ibm_sherbrooke | 2025-03-07 | 20 | 1024 | 1| 0.12109375 |         
+| ibm_kyiv | 2025-03-09 | 20 | 1024 | 1  | 0.2841796875 |
+| ibm_torino | 2025-03-11 | 20 | 1024 | 1 | 0.4853515625 |
+
