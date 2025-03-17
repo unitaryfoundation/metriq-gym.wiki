@@ -40,8 +40,6 @@ bseq.input.json
     "shots": 1000
 }
 ```
-Commit:
-[feb06fd](https://github.com/unitaryfund/metriq-gym/commit/feb06fd2698c2ca8a95019f1c6ee096229cc45b8)
 
 Command:
 ```
@@ -53,18 +51,15 @@ python metriq_gym/run.py dispatch bseq.input.json --provider <provider> --device
 |ibm|ibm_brussels|BSEQ|2025-02-26T21:07:07.650854|feb06fd|**BSEQResult(largest_connected_size=52, fraction_connected=0.4094488188976378)**|
 |ibm|ibm_strasbourg|BSEQ|2025-02-26T21:12:42.886197|feb06fd|**BSEQResult(largest_connected_size=37, fraction_connected=0.29133858267716534)**|
 |ibm|ibm_sherbrooke|BSEQ|2025-02-26T21:26:20.717108|feb06fd|**BSEQResult(largest_connected_size=100, fraction_connected=0.7874015748031497)**|
-|aws|arn:aws:braket:eu-north-1::device/qpu/iqm/Garnet|BSEQ|2025-02-26T21:21:58.614002|feb06fd
-|**BSEQResult(largest_connected_size=20, fraction_connected=1.0)**|
+|ibm|ibm_fez|BSEQ||c749d44|
+|ibm|ibm_torino|BSEQ||c749d44
+|ibm|ibm_marrakesh|BSEQ||c749d44
+|aws|arn:aws:braket:eu-north-1::device/qpu/iqm/Garnet|BSEQ|2025-02-26T21:21:58.614002|feb06fd|**BSEQResult(largest_connected_size=20, fraction_connected=1.0)**|
 |aws|arn:aws:braket:us-west-1::device/qpu/rigetti/Ankaa-3|BSEQ|2025-02-26T21:24:00.500747|feb06fd|**BSEQResult(largest_connected_size=6, fraction_connected=0.07317073170731707)**|
+
 
 # Circuit Layer Operation Per Second (CLOPS)
 
-Parameters were set to default values from [qiskit-device-benchmarking](https://github.com/qiskit-community/qiskit-device-benchmarking/tree/main/qiskit_device_benchmarking/clops).
-
-| Device | Date | Qubits | Shots | Trials | Circuit Type | CLOPS |
-|---|---|---|---|---|---|---|
-| ibm-nazca | 2024-11-12 | 100 | 100 | 1000 | twirled | 29704 |         
-| ibm-sherbrooke | 2024-11-12 | 100 | 100 | 1000 | twirled | 28711 |
 
 
 # Quantum Machine Learning (QML) Kernel circuit accuracy
