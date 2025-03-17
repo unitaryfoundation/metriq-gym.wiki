@@ -69,9 +69,9 @@ Check [Issue 64](https://github.com/unitaryfund/metriq-gym/issues/63) for the pl
 qml_kernel.input.json
 ```
 {
-    "benchmark_name": "qml_kernel",
-    "num_qubits": 20,
-    "shots": 1024
+  "benchmark_name": "QML Kernel",
+  "num_qubits": 20,
+  "shots": 1000
 }
 ```
 
