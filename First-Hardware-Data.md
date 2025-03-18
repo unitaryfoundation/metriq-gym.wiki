@@ -53,7 +53,7 @@ python metriq_gym/run.py dispatch bseq.input.json --provider <provider> --device
 |ibm|ibm_sherbrooke|BSEQ|2025-02-26T21:26:20.717108|feb06fd|**BSEQResult(largest_connected_size=100, fraction_connected=0.7874015748031497)**|
 |ibm|ibm_fez|BSEQ||c749d44||
 |ibm|ibm_torino|BSEQ|2025-03-17T15:56:30.779962|c749d44|**BSEQResult(largest_connected_size=71, fraction_connected=0.5338345864661654)**|
-|ibm|ibm_marrakesh|BSEQ||c749d44|**BSEQResult(largest_connected_size=150, fraction_connected=0.9615384615384616)**|
+|ibm|ibm_marrakesh|BSEQ|2025-03-17T15:58:09.022280|c749d44|**BSEQResult(largest_connected_size=150, fraction_connected=0.9615384615384616)**|
 |aws|arn:aws:braket:eu-north-1::device/qpu/iqm/Garnet|BSEQ|2025-02-26T21:21:58.614002|feb06fd|**BSEQResult(largest_connected_size=20, fraction_connected=1.0)**|
 |aws|arn:aws:braket:us-west-1::device/qpu/rigetti/Ankaa-3|BSEQ|2025-02-26T21:24:00.500747|feb06fd|**BSEQResult(largest_connected_size=6, fraction_connected=0.07317073170731707)**|
 
