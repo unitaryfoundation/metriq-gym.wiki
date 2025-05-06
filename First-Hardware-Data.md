@@ -64,7 +64,7 @@ python metriq_gym/run.py dispatch bseq.input.json --provider <provider> --device
 
 # Quantum Machine Learning (QML) Kernel circuit accuracy
 
-Check [Issue 64](https://github.com/unitaryfund/metriq-gym/issues/63) for the plot of hardware results as a function of number of qubits.
+Check [Issue 64](https://github.com/unitaryfund/metriq-gym/issues/63) for the plot of hardware results as a function of number of qubits. The table below are partial results.
 
 qml_kernel.input.json
 ```
@@ -90,3 +90,9 @@ python metriq_gym/run.py dispatch qml_kernel.input.json --provider <provider> --
 | aws | iqm/Garnet | 2025-03-14 | 8 | 1000 | 1 | 0.92 |
 | aws | iqm/Garnet | 2025-03-14 | 10 | 1000 | 1 | 0.91 |
 | aws | iqm/Garnet | 2025-03-17 | 20 | 1000 | 1 | 0.781 |
+| aws | ionq/Forte1 | 2025-05-05 | 2 | 500 | 1 | 0.988 |
+| aws | ionq/Forte1 | 2025-05-06 | 10 | 500 | 1 | 0.994 |
+| aws | ionq/Forte1 | 2025-05-06 | 18 | 500 | 1 | 0.996 |
+| aws | ionq/Forte1 | 2025-05-06 | 20 | 500 | 1 | 1.0 |
+| aws | ionq/Forte1 | 2025-05-06 | 30 | 500 | 1 | 0.992 |
+| aws | ionq/Forte1 | 2025-05-06 | 36 | 500 | 1 | 0.992 |
