@@ -85,14 +85,3 @@ python metriq_gym/run.py dispatch qml_kernel.input.json --provider <provider> --
 | ibm | ibm_sherbrooke | 2025-03-07 | 20 | 1024 | 1| 0.12109375 |         
 | ibm | ibm_kyiv | 2025-03-09 | 20 | 1024 | 1  | 0.2841796875 |
 | ibm | ibm_torino | 2025-03-11 | 20 | 1024 | 1 | 0.4853515625 |
-| aws | iqm/Garnet | 2025-03-14 | 4 | 1000 | 1 | 0.971 |
-| aws | iqm/Garnet | 2025-03-14 | 6 | 1000 | 1 | 0.939 |
-| aws | iqm/Garnet | 2025-03-14 | 8 | 1000 | 1 | 0.92 |
-| aws | iqm/Garnet | 2025-03-14 | 10 | 1000 | 1 | 0.91 |
-| aws | iqm/Garnet | 2025-03-17 | 20 | 1000 | 1 | 0.781 |
-| aws | ionq/Forte1 | 2025-05-05 | 2 | 500 | 1 | 0.988 |
-| aws | ionq/Forte1 | 2025-05-06 | 10 | 500 | 1 | 0.994 |
-| aws | ionq/Forte1 | 2025-05-06 | 18 | 500 | 1 | 0.996 |
-| aws | ionq/Forte1 | 2025-05-06 | 20 | 500 | 1 | 1.0 |
-| aws | ionq/Forte1 | 2025-05-06 | 30 | 500 | 1 | 0.992 |
-| aws | ionq/Forte1 | 2025-05-06 | 36 | 500 | 1 | 0.992 |
