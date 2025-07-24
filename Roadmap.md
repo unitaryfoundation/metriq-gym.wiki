@@ -1,4 +1,4 @@
-This is a public roadmap for the overall Metriq project, that is, both metriq-gym and the metriq.info website.
+This is a public roadmap for the overall Metriq project, that is, both [metriq-gym](https://github.com/unitaryfoundation/metriq-gym) and the [metriq.info](https://metriq.info/) website.
 
 ## Presentation
 
@@ -20,6 +20,6 @@ This is a public roadmap for the overall Metriq project, that is, both metriq-gy
 ## Data
 
 * An expert-driven opinionated suite of tests ⭐ 
-* overall Metriq-score™ (à la Geekbench) – https://github.com/unitaryfoundation/metriq-gym/issues/299
+* Overall Metriq-score™ (à la Geekbench) – https://github.com/unitaryfoundation/metriq-gym/issues/299
 * Normalize name and properties of devices
 
